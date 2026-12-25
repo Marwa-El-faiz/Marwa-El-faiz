@@ -1,139 +1,103 @@
-<h1 align="center">Hi, I'm Marwa El Faiz 👋</h1>
-<h3 align="center">Software Engineering Student @ ENSAH | Full-Stack & Backend Developer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Java%20%7C%20Spring%20Boot-informational?style=flat-square&color=6DB33F" />
-  <img src="https://img.shields.io/badge/Exploring-Cloud%20%26%20DevOps-informational?style=flat-square&color=0091EA" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaboration-informational?style=flat-square&color=8E44AD" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Marwa%20El%20Faiz&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineering%20Student%20at%20ENSAH&descSize=18&descAlignY=57" alt="Marwa El Faiz, Software Engineering Student at ENSAH" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=650&lines=Full-Stack+and+Backend+Developer;Java+and+Spring+Boot;Building+automation-oriented+software;Growing+toward+Cloud+and+DevOps" alt="Full-Stack and Backend Developer" />
 
-### 👩‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marwa-el-faiz-6a406a330/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwaelfaiz45@gmail.com)
+![Profile views](https://komarev.com/ghpvc/?username=Marwa-El-faiz&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS)
 
-I am a Software Engineering student at **ENSAH** with a strong interest in building reliable, maintainable, and scalable software.
+</div>
 
-My experience spans **full-stack development, backend engineering, automation, and application architecture**. I am currently deepening my expertise in **Java and Spring Boot** while expanding toward **Cloud Computing and DevOps**.
+## About
 
-I enjoy working on projects that solve practical problems and give me the opportunity to understand the complete software lifecycle — from development and testing to deployment and automation.
+I am a Software Engineering student at **ENSAH** who builds reliable and maintainable applications, from database design to user interface. My main focus is backend development with **Java and Spring Boot**, and I am expanding toward **Cloud Computing and DevOps**.
 
----
+- **Currently:** strengthening software architecture, Docker and CI/CD
+- **Interested in:** automation and practical uses of AI in software systems
+- **Open to:** internship opportunities and collaboration
 
-### 🎯 Current Focus
+## Experience
 
-- 🔧 Developing applications with **Java and Spring Boot**
-- 🏗️ Strengthening backend and software architecture skills
-- ☁️ Exploring **Docker, CI/CD, Cloud Computing, and DevOps**
-- 🤖 Building automation-oriented software solutions
-- 🧠 Exploring practical applications of **AI in software systems**
+**Software Development Intern, IT Department, SEWS Cabind Maroc**
 
----
+Worked on an industrial report automation platform:
 
-### 🛠️ Technical Skills
+- Extraction of ERP and Excel data, with dashboards, anomaly detection and predictions
+- REST backend with Java 17, Spring Boot, Spring Security (JWT), JPA and MySQL
+- React frontend and automated reporting with Apache POI and JasperReports
+- AI-based analytics through the NVIDIA API
+
+## Featured Projects
+
+### [Report Automation Platform](https://github.com/Marwa-El-faiz/report-automation-platform)
+
+![Last commit](https://img.shields.io/github/last-commit/Marwa-El-faiz/report-automation-platform?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Marwa-El-faiz/report-automation-platform?style=flat-square)
+
+Turns raw industrial data into dashboards and ready-to-share reports.
+
+`Java 17` `Spring Boot` `React` `MySQL` `JasperReports` `Apache POI`
+
+### [DevCollab](https://github.com/Marwa-El-faiz/DevCollab)
+
+![Last commit](https://img.shields.io/github/last-commit/Marwa-El-faiz/DevCollab?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Marwa-El-faiz/DevCollab?style=flat-square)
+
+Collaborative project and task management for development teams, with OAuth2 sign-in and AI features powered by LLaMA 3.3 70B.
+
+`Laravel 12` `PHP` `MySQL` `JavaScript` `OAuth2` `Groq API`
+
+### [FoodOrbit](https://github.com/Marwa-El-faiz/FoodRush)
+
+![Last commit](https://img.shields.io/github/last-commit/Marwa-El-faiz/FoodRush?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Marwa-El-faiz/FoodRush?style=flat-square)
+
+Multilingual desktop food delivery application with multi-role user management, order processing, dashboards and an AI chatbot.
+
+`C++` `Qt` `SQLite`
+
+## Recently Updated Repositories
+
+<!--REPOS:START-->
+| Repository | Description | Language | Last update |
+|---|---|---|---|
+| [projet-parking-nosql](https://github.com/Marwa-El-faiz/projet-parking-nosql) | Gestion d'un parking en temps réel : persistance polyglotte MongoDB + Redis + Cassandra, déployée avec Docker Compose. Projet NoSQL . | Python | 2026-12-06 |
+| [python_project](https://github.com/Marwa-El-faiz/python_project) | - | Python | 2026-12-05 |
+| [ibn-network-automation](https://github.com/Marwa-El-faiz/ibn-network-automation) | Prototype IBN : automatisation de configurations Cisco avec Ansible, sauvegardes versionnées et détection de dérive avec Git (projet GI2) | - | 2026-12-04 |
+| [report-automation-platform](https://github.com/Marwa-El-faiz/report-automation-platform) | In industrial environments, teams use data from multiple sources (ERP, Excel, manual exports) to create reports. This project aims to automate data extraction, processing, and reporting to reduce manual effort and improve access to insights. | JavaScript | 2026-07-27 |
+| [gdg-ensah-links](https://github.com/Marwa-El-faiz/gdg-ensah-links) | - | HTML | 2026-07-17 |
+<!--REPOS:END-->
+
+## Tech Stack
+
+<div align="center">
 
 **Languages**
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Backend & Frameworks**
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![REST APIs](https://img.shields.io/badge/-REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
+<img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,php" alt="Java, C++, C, Python, JavaScript, PHP" />
 
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+**Backend and Frontend**
 
-**Databases**
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring,laravel,nodejs,react,vue,html,css,bootstrap,tailwind&perline=9" alt="Spring Boot, Laravel, Node.js, React, Vue.js, HTML, CSS, Bootstrap, Tailwind CSS" />
 
-**DevOps & Development Tools**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+**Databases and Tools**
 
-**Other Technologies**
-`Qt` `Chart.js` `JasperReports` `Apache POI`
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,docker,linux,git,github,postman,qt&perline=9" alt="MySQL, PostgreSQL, SQLite, Docker, Linux, Git, GitHub, Postman, Qt" />
 
----
+</div>
 
-### 🚀 Selected Projects
+## GitHub Activity
 
-#### 📊 [Report Automation Platform](https://github.com/Marwa-El-faiz/report-automation-platform)
-A full-stack industrial application designed to automate reporting workflows, from data processing to visualization and report generation.
-- **Key areas:** Data extraction, dashboards, anomaly detection, prediction, automated reporting
-- **Tech stack:** Java · Spring Boot · React · MySQL · Apache POI · JasperReports
+<div align="center">
 
-#### 🤝 [DevCollab](https://github.com/Marwa-El-faiz/DevCollab)
-A full-stack project management platform designed to support collaboration and task management within software development teams.
-- **Tech stack:** PHP · Laravel · MySQL · JavaScript
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Marwa-El-faiz&theme=github_dark" alt="GitHub profile summary" />
 
-#### 🍔 [FoodOrbit](https://github.com/Marwa-El-faiz/FoodRush)
-A desktop food delivery application developed with C++ and Qt, including user management, order processing, dashboards, and an AI-powered chatbot.
-- **Tech stack:** C++ · Qt · SQLite
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Marwa-El-faiz&theme=github_dark" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Marwa-El-faiz&theme=github_dark" alt="GitHub statistics" />
 
----
+<img src="https://streak-stats.demolab.com?user=Marwa-El-faiz&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
 
-### 🧭 Engineering Direction
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Marwa-El-faiz&theme=github-compact&hide_border=true&area=true" alt="Contribution activity over the last month" />
 
-My current learning path is focused on becoming a well-rounded software engineer:
+</div>
 
-```text
-Software Engineering
-        ↓
-Full-Stack Development
-        ↓
-Backend Engineering
-        ↓
-Software Architecture
-        ↓
-Automation & AI
-        ↓
-Cloud & DevOps
-```
-
-I am particularly interested in the engineering practices behind modern applications:
-
-```text
-Develop → Test → Containerize → Deploy → Monitor
-```
-
----
-
-### 💼 Experience
-
-I have gained hands-on experience developing software in both academic and professional environments, including full-stack applications and an industrial reporting automation platform.
-
-📄 *[View my professional experience →](#)*
-
----
-
-### 📫 Let's Connect
-
-I am always interested in learning, collaborating on meaningful projects, and connecting with people working in software engineering, cloud, and DevOps.
-
-<p align="left">
-  <a href="mailto:marwaelfaiz45@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/marwa-el-faiz-6a406a330/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Marwa-El-faiz" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="" />
