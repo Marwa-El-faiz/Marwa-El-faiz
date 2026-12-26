@@ -47,7 +47,7 @@ Collaborative project and task management for development teams, with OAuth2 sig
 
 `Laravel 12` `PHP` `MySQL` `JavaScript` `OAuth2` `Groq API`
 
-### [FoodOrbit](https://github.com/Marwa-El-faiz/FoodRush)
+### [FoodOrbit](https://github.com/Marwa-El-faiz/FoodOrbit.git)
 
 ![Last commit](https://img.shields.io/github/last-commit/Marwa-El-faiz/FoodRush?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Marwa-El-faiz/FoodRush?style=flat-square)
 
