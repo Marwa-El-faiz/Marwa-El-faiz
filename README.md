@@ -49,7 +49,6 @@ Collaborative project and task management for development teams, with OAuth2 sig
 
 ### [FoodOrbit](https://github.com/Marwa-El-faiz/FoodOrbit.git)
 
-![Last commit](https://img.shields.io/github/last-commit/Marwa-El-faiz/FoodRush?style=flat-square) ![Top language](https://img.shields.io/github/languages/top/Marwa-El-faiz/FoodRush?style=flat-square)
 
 Multilingual desktop food delivery application with multi-role user management, order processing, dashboards and an AI chatbot.
 
