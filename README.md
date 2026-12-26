@@ -83,20 +83,3 @@ Multilingual desktop food delivery application with multi-role user management, 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,docker,linux,git,github,postman,qt&perline=9" alt="MySQL, PostgreSQL, SQLite, Docker, Linux, Git, GitHub, Postman, Qt" />
 
 </div>
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Marwa-El-faiz&theme=github_dark" alt="GitHub profile summary" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Marwa-El-faiz&theme=github_dark" alt="Repositories per language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Marwa-El-faiz&theme=github_dark" alt="GitHub statistics" />
-
-<img src="https://streak-stats.demolab.com?user=Marwa-El-faiz&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Marwa-El-faiz&theme=github-compact&hide_border=true&area=true" alt="Contribution activity over the last month" />
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" alt="" />
